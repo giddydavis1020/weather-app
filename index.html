@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Forecast Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Weather Forecast Dashboard">
+    <meta name="keywords" content="HTML">
+    <meta name="author" content="Amaya Davis">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="https://giddydavis1020.github.io/amaya-davis-intro/">Back to Portfolio</a></li>
+        </ul>
+    </nav>
+
+<header>
+    <h1>Weather Forecast Dashboard</h1>
+    <section id="controls">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <input type="text" id="stateInput" placeholder="Enter state (e.g. Georgia)">
+            <button id="searchBtn">Get City Weather</button>
+
+        <hr>
+
+    
+            <button id="forecastBtn">7-Day Forecast</button>
+
+            <label>
+
+            <div id="clock">
+                Current Time: <span id="timeDisplay">--:--:--</span>
+            </div>
+
+                Units:
+                <select id="unitSelect">
+                    <option value="c">Celsius (°C)</option>
+                    <option value="f">Fahrenheit(°F)</option>
+                </select>
+            </label>
+    </section>
+</header>
+
+    <section id="weather">
+        <h2>Current Weather</h2>
+
+    </section>
+
+
+    <section id="forecast">
+        <h2>7-Day Forecast</h2>
+
+    </section>
+
+    <section id="results">
+        <h2>Weather Info</h2>
+        <div id="weatherData"></div>
+    </section>
+    <script src="js/index.js"></script>
+</body>
+
+
+</html>
